@@ -19,4 +19,6 @@
   <li><a href="https://github.com/nbcamp-mot/puppy-ground/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4">역할 분담</a></li>
 </ul>
 
-<h2><a href="https://github.com/nbcamp-mot/puppy-ground/wiki/%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C">참고자료</a></h2>
+<h2>팀 기술 스택</h2>
+<li>FE 기술 스택 선택 이유 정리</li>
+<li>사용한 기술 스택</li>
