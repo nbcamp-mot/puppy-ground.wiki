@@ -13,6 +13,7 @@
 <h2>개발 자료</h2>
 <ul>
   <li><a href="https://github.com/nbcamp-mot/puppy-ground/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">코딩 컨벤션</a></li>
+  <li><a href="https://github.com/nbcamp-mot/puppy-ground/wiki/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84">와이어프레임</a></li>
   <li><a href="https://github.com/nbcamp-mot/puppy-ground/wiki/API-%EB%AA%85%EC%84%B8">ERD</a></li>
   <li><a href="https://github.com/nbcamp-mot/puppy-ground/wiki/%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0">디렉토리 구조</a></li>
   <li><a href="https://github.com/nbcamp-mot/puppy-ground/wiki/%EA%B9%83-%EC%A0%84%EB%9E%B5">깃 전략</a></li>
