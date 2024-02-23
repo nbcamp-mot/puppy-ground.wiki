@@ -3,7 +3,7 @@
   <li>🎉 팀명</li>
   <li>👥 멤버</li>
   <li>🙋 우리 팀의 약속</li>
-  <li>⭐ 우리 팀의 목표</li>
+  <li>⭐ 회의 시간</li>
 </ul>
 <h2><a href="https://github.com/nbcamp-mot/puppy-ground/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8">기능 명세</a></h2>
 <ul>
