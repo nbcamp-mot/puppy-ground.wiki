@@ -19,7 +19,7 @@
   <li><a href="https://github.com/nbcamp-mot/puppy-ground/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4">역할 분담</a></li>
 </ul>
 
-<h2>팀 기술 스택</h2>
+<h2>의사 결정</h2>
 <ul>
   <li><a href="https://github.com/nbcamp-mot/puppy-ground/wiki/FE-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0-%EC%A0%95%EB%A6%AC">FE 기술 스택 선택 이유 정리</a></li>
   <li><a href="https://github.com/nbcamp-mot/puppy-ground/wiki/%EC%82%AC%EC%9A%A9%ED%95%9C-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">사용한 기술 스택</a> 
