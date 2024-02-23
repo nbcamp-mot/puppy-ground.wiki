@@ -27,3 +27,4 @@
 </ul>
 
 <h2><a href="https://github.com/nbcamp-mot/puppy-ground/wiki/%EC%9C%A0%EC%A0%80-%ED%94%BC%EB%93%9C%EB%B0%B1">유저 피드백</a></h2>
+<h2><a href="https://github.com/nbcamp-mot/puppy-ground/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">트러블 슈팅</a></h2>
